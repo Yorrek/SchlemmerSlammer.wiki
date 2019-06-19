@@ -7,4 +7,6 @@
 * http://www.swethasubramanian.com/portfolio/
 * http://snap.stanford.edu/class/cs224w-2017/projects/cs224w-34-final.pdf
 * http://vislab.mat.ucsb.edu/2019/p3/Chantal_Nguyen/index.html
+* https://www.kaggle.com/c/whats-cooking/kernels
+* https://www.yummly.com/insights/understanding-cuisines
 * 
